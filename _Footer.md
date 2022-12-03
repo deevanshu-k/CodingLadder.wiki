@@ -1,0 +1,1 @@
+CodingGhost@copyright reserved
